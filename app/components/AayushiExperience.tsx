@@ -2,6 +2,7 @@
 
 import React, { useCallback, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import PetalBurst, { createPetalBurst, PetalItem } from "./PetalBurst";
 import GallerySection from "./GallerySection";
 import AuraPalette from "./AuraPalette";
@@ -62,6 +63,12 @@ export default function AayushiExperience() {
             <a href="#letter" className="hover:text-rose-600 transition-colors">
               Letter
             </a>
+            <Link
+              href="/muse"
+              className="rounded-full bg-rose-100/90 border border-rose-200 px-3.5 py-1 text-rose-700 font-semibold hover:bg-rose-200/80 transition-colors"
+            >
+              Crimson Exhibit ✦
+            </Link>
           </div>
 
           <button
@@ -210,6 +217,30 @@ export default function AayushiExperience() {
 
         {/* Love Letter */}
         <LoveLetter onOpen={triggerSparkles} />
+
+        {/* Teaser Card to The Crimson Exhibit (/muse) */}
+        <section className="py-12 px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-4xl rounded-[2rem] bg-gradient-to-r from-rose-100 via-amber-50 to-pink-100 border border-rose-200 p-7 sm:p-10 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div className="text-center sm:text-left">
+              <span className="inline-block rounded-full bg-white/90 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-rose-700 mb-2">
+                New · Museum Edition
+              </span>
+              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-[#2D1E2F]">
+                The Crimson Exhibit
+              </h3>
+              <p className="mt-1 text-sm sm:text-base text-[#5B465E]">
+                Four museum moments in crimson &amp; moonlight—with a little
+                teasing.
+              </p>
+            </div>
+            <Link
+              href="/muse"
+              className="shrink-0 rounded-full bg-[#2D1E2F] px-6 py-3 text-sm font-semibold text-white shadow-md hover:bg-rose-700 transition-all"
+            >
+              Step Inside →
+            </Link>
+          </div>
+        </section>
       </main>
 
       {/* Bright Colorful Footer */}
