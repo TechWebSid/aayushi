@@ -69,6 +69,12 @@ export default function AayushiExperience() {
             >
               Crimson Exhibit ✦
             </Link>
+            <Link
+              href="/story"
+              className="rounded-full bg-amber-100/90 border border-amber-200 px-3.5 py-1 text-amber-800 font-semibold hover:bg-amber-200/80 transition-colors"
+            >
+              IG Story 📱
+            </Link>
           </div>
 
           <button
